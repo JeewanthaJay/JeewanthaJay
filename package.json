@@ -1,0 +1,13 @@
+{
+  "name": "jeewanthajay-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GitHub profile README assets + Batcomputer telemetry generator",
+  "scripts": {
+    "stats": "node scripts/stats.mjs"
+  },
+  "dependencies": {
+    "opentype.js": "^1.3.4"
+  }
+}
