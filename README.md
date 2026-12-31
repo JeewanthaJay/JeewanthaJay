@@ -12,7 +12,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/title-batcave.svg" width="100%" alt="01 — The Batcave: who is Jeewa">
+  <img src="https://hits.sh/github.com/JeewanthaJay/JeewanthaJay.svg?label=BATCAVE%20VISITORS&color=FFD60A&labelColor=12161F&style=for-the-badge&logo=github" alt="Batcave visitors — GitHub profile views">
+</p>
+
+<p align="center">
+  <img src="assets/title-batcave.svg" width="100%" alt="01 — The Batcave: who is Jeewantha">
 </p>
 
 <p align="center">
